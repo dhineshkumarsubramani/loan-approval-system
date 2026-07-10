@@ -49,6 +49,19 @@ loan-approval-system/
 
 ## Running the Examples
 
+### Quick Demo - Run All Versions
+```bash
+# Option 1: Python demo script (recommended)
+python run_demo.py
+
+# Option 2: Windows batch file
+demo.bat
+
+# Option 3: PowerShell script
+powershell -ExecutionPolicy Bypass -File demo.ps1
+```
+
+### Individual Version Execution
 Each version can be run independently:
 
 ```bash
